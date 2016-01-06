@@ -12,4 +12,7 @@
     
 ### Peripheral infrastructure
 * Any computer running Ubuntu 14.04+ (15.04 recommended) See [Installation Instructions](https://github.com/robotics/factorymonitor/wiki/Installation-Instructions)
+* Ethernet Switch (an existing ethernet network with static ip's or infinite lease times will do)
+
+### Network Structure
  
