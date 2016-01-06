@@ -15,4 +15,3 @@
 * Ethernet Switch (an existing ethernet network with static ip's or infinite lease times will do)
 
 ### Network Structure
- 
