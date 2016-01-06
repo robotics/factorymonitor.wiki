@@ -8,10 +8,10 @@ The package has been tested on ROS Indigo/Jade and Ubuntu 14.04/15.04.
 * Installation Instructions
 * Dependencies
 * Packages
-** Sensor Hub
-** Foxconn Server
-** Factory Launch
-** Change Viewer
-** Acc Node
+** [[Sensor Hub]]
+** [[Foxconn Server]]
+** [[Factory Launch]]
+** [[Change Viewer]]
+** [[Acc Node]]
 
 
