@@ -15,3 +15,4 @@
 * Ethernet Switch (an existing ethernet network with static ip's or infinite lease times will do)
 
 ### Network Structure
+![Connection Schematic](https://raw.githubusercontent.com/robotics/factorymonitor/master/wiki_images/conn_schematic.png)
