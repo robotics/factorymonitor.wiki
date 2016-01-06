@@ -1,4 +1,4 @@
-## Equipment Required:
+## Equipment setup:
 
 ### Large Sensor Platform (Blue Box):
 * Blue box
