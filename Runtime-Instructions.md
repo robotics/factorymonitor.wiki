@@ -11,5 +11,5 @@
 * HDMI capable TV/monitor
     
 ### Peripheral infrastructure
-* Any computer running Ubuntu 14.04+ (15.04 recommended) See [Installation Instructions]
+* Any computer running Ubuntu 14.04+ (15.04 recommended) See [Installation Instructions](https://github.com/robotics/factorymonitor/wiki/Installation-Instructions)
  
