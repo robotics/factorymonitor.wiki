@@ -16,3 +16,8 @@
 
 ### Network Structure:
 ![Connection Schematic](https://raw.githubusercontent.com/robotics/factorymonitor/master/wiki_images/conn_schematic.png)
+
+## Software Setup
+* [Ubuntu Configuration](https://github.com/robotics/factorymonitor/wiki/Ubuntu-Config)
+* [ROS Configuration](https://github.com/robotics/factorymonitor/wiki/ROS-Config)
+* [Individual Package Configuration](https://github.com/robotics/wiki/Packages)
