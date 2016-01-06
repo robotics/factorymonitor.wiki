@@ -5,6 +5,7 @@ This Package is a metapackage which contains multiple other packages within it. 
 The package has been tested on ROS Indigo/Jade and Ubuntu 14.04/15.04.
 
 ===Menu:===
+* [[Hardware]]
 * [[Installation Instructions]]
 * [[Dependencies]]
 * Packages
