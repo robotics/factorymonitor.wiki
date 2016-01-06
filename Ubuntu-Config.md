@@ -4,7 +4,7 @@ When a USB serial port device is connected to Ubuntu, it assigns it a device nam
 
 Using your favorite editor open the following file: 
 
-    80-usb-serial.rules
+    /etc/udev/rules.d/80-usb-serial.rules
 
 Add the following lines to the file:
 
