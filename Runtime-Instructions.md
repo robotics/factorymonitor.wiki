@@ -6,6 +6,10 @@
 * Ethernet Cable
 
 **For Debugging:**
-* HDMI cable (for debugging)
+* mini-HDMI to HDMI cable (for debugging)
 * Mouse & Keyboard
+* HDMI capable TV/monitor
     
+### Peripheral infrastructure
+* Any computer running Ubuntu 14.04+ (15.04 recommended) See [Installation Instructions]
+ 
