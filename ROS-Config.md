@@ -2,14 +2,11 @@ This portion of the tutorial assumes the sensor nodes have all the preliminary s
 
 Cloning software repo sources:
 * Change into src directory: 
-
     cd ~/catkin_ws/src/
 * Clone the factorymonitor and iai_kinect repositories
-
     git clone https://github.com/robotics/factorymonitor.git
     git clone https://github.com/code-iai/iai_kinect2.git
 
 * Compile code
-
     cd ~/catkin_ws/
     catkin_make
